@@ -1,0 +1,22 @@
+#include <windows.h>
+1 ICON "native\\ScreenTree.ico"
+1 VERSIONINFO
+FILEVERSION @NUMBERS@
+PRODUCTVERSION @NUMBERS@
+FILETYPE VFT_APP
+BEGIN
+BLOCK "StringFileInfo"
+BEGIN
+BLOCK "040904B0"
+BEGIN
+VALUE "FileDescription", "ScreenTree - Local screen time tracker"
+VALUE "ProductName", "ScreenTree"
+VALUE "FileVersion", "@VERSION@"
+VALUE "ProductVersion", "@VERSION@"
+END
+END
+BLOCK "VarFileInfo"
+BEGIN
+VALUE "Translation", 0x409, 1200
+END
+END

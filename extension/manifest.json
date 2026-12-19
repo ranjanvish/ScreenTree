@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ScreenTree • Local website time",
+  "description": "Shares only the focused hostname with your local ScreenTree recorder when enabled. No page titles, paths or query strings.",
+  "version": "1.0.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAq8FL6cGH3tYHl9C1S+II/CvOaZ0aH3knZ16OmoGzyXkpzcDzPlPGgOHOzbXNC6yxhubXxYy6d1CwVwOKfoKpOHFvHOLCdUI42hldvfKtbyODgEHA+fYX/xERlYHkgZwKU+guQEkHUJ6h+/l2TA6e12/WOfz94oxJLtRmEbtsX5CBRGGa6DIAqWpyhYYXr17lcEgOSxsxc172tfr5DcfFLqVdyNYqYo8BwQhL+g322ynFQTXU/zUhCKMg9YTzoUiTTMSSossIoJ978TbwHebIdDOyte8S+3uS7Si8xIvCM9H6qkf9O0HhbqNs/JGgUXJn0PvDw+RwJWDh+4lBGFl7/QIDAQAB",
+  "permissions": [
+    "tabs",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "incognito": "not_allowed"
+}

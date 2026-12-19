@@ -1,0 +1,4 @@
+# The local updater hashes source bytes. Keep the original line endings.
+* -text
+*.ico binary
+*.png binary
